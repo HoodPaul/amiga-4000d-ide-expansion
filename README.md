@@ -121,6 +121,6 @@ Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and A
 
 - [Amiga power distribution board](https://github.com/HoodPaul/amiga-power-distribution) · Supply drives and accessories from a protected floppy power lead.
 - [A4000 SD-to-IDE bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) · Mount an SD35VC0 adaptor in the expansion bay.
-- [A7 memory modules](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Build 4 MB or 8 MB SIMMs for the A4000 motherboard.
+- [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16) · Build 4 MB or 8 MB SIMMs for the A4000 motherboard.
 
 [Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

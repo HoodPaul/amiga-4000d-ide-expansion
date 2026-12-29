@@ -2,6 +2,10 @@
 
 Updated: **29 December 2026**. Current PCB revision: **0.1**.
 
+## 29 December 2026 · SIMM repository link
+
+Updated the related project link in the README and checked that the new 1M×16 address points to the same Rev A7 repository. The IDE board and its manufacturing files are unchanged. Physical fit and operation remain unverified.
+
 ## 29 December 2026 · KiCad board previews
 
 Rendered both sides of the Rev 0.1 IDE expansion board in KiCad 10.0.9 from `b3998c4a64b2`. The temporary render copy hides components and solder paste to show the gold pads. Checked the images, board markings and local links. The PCB and manufacturing files are unchanged.
