@@ -2,7 +2,12 @@
 
 A compact IDE expansion and floppy pass-through PCB for the **Amiga 4000 Desktop**, built to match a **black PCB, white silkscreen and gold exposed-pad** appearance. Current revision: **0.1**.
 
-Project collaboration: **Paul of UK Computing Limited**, **Jon of JMC Electronics**, and **AI assistance through Codex**.
+> [!WARNING]
+> **Hobbyist project. Build and use at your own risk.**
+>
+> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
+>
+> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
 
 The board provides two 40-pin IDE outputs, each intended for a master and slave device, plus a 34-pin floppy pass-through. The two motherboard sockets and both interrupt diodes fit underneath.
 
@@ -103,3 +108,11 @@ python3 source/verify_design.py
 | [NOTICE.md](NOTICE.md) | Collaboration, supplied artwork and library notices |
 
 Related project: [Amiga 72-pin FPM SIMM](https://github.com/HoodPaul/amiga-72pin-fpm-simm).
+
+## Reproduction
+
+You may make this board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
+
+## Attribution
+
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. The collaborators ask that the UK Computing and JMC artwork remains in its existing positions on shared versions and manufactured boards derived from this design, with the project and template credits retained. See [attribution and supplied artwork](NOTICE.md).

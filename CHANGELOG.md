@@ -1,5 +1,10 @@
 # Changelog
 
+## 29 December 2026 · Reproduction and safety
+
+- Added the [safety notice](DISCLAIMER.md) and a warning in the README.
+- Clarified [permission for personal and non-commercial builds](NOTICE.md#permission-to-reproduce) and how to request commercial use. The PCB and fabrication files are unchanged.
+
 ## Revision 0.1 - 26 October 2026
 
 - Compact 58.42 × 55.88 mm four-layer PCB for the Amiga 4000 Desktop.
