@@ -1,6 +1,6 @@
 # Amiga 4000D IDE Expansion
 
-A compact IDE expansion and floppy pass-through PCB for the **Amiga 4000 Desktop**, built to match a **black PCB, white silkscreen and gold exposed-pad** appearance. Current revision: **0.1**.
+**Revision 0.1** adds two 40-pin IDE headers and a 34-pin floppy pass-through to the **Amiga 4000 Desktop**. Each IDE header is designed for a master and slave pair with compatible software.
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**
@@ -9,11 +9,9 @@ A compact IDE expansion and floppy pass-through PCB for the **Amiga 4000 Desktop
 >
 > Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
 
-The board provides two 40-pin IDE outputs, each intended for a master and slave device, plus a 34-pin floppy pass-through. The two motherboard sockets and both interrupt diodes fit underneath.
+**Prototype status** · On 26 October 2026, Paul reported that he had submitted the PCB for fabrication. Physical fit and operation in an Amiga remain unverified.
 
-**Status, 26 October 2026:** Paul reports that revision 0.1 has been submitted for PCB fabrication. No assembled board, physical fit or operation in an Amiga has yet been verified.
-
-For engineering or AI work, start with [AGENTS.md](AGENTS.md), the [current handover](docs/AI-HANDOVER.md) and the [documentation index](docs/README.md).
+The two motherboard sockets and both interrupt diodes fit underneath. The board uses black solder mask, white silkscreen and exposed gold pads.
 
 ![Front appearance](previews/appearance-front.png)
 ![Rear appearance](previews/appearance-rear.png)
@@ -96,6 +94,8 @@ python3 source/verify_design.py
 
 ## Project contents
 
+For design work, start with the [documentation index](docs/README.md), [current handover](docs/AI-HANDOVER.md) and [project instructions](AGENTS.md).
+
 | Path | Purpose |
 |---|---|
 | Root KiCad files and A4000_Local.pretty | Authoritative editable CAD |
@@ -107,8 +107,6 @@ python3 source/verify_design.py
 | [source/](source/) | Portable audit and native KiCad checking/export tools |
 | [NOTICE.md](NOTICE.md) | Collaboration, supplied artwork and library notices |
 
-Related project: [Amiga 72-pin FPM SIMM](https://github.com/HoodPaul/amiga-72pin-fpm-simm).
-
 ## Reproduction
 
 You may make this board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
@@ -116,3 +114,11 @@ You may make this board or have it made for **personal and non-commercial use on
 ## Attribution
 
 Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. The collaborators ask that the UK Computing and JMC artwork remains in its existing positions on shared versions and manufactured boards derived from this design, with the project and template credits retained. See [attribution and supplied artwork](NOTICE.md).
+
+## Related projects
+
+- [Amiga power distribution board](https://github.com/HoodPaul/amiga-power-distribution) · Supply drives and accessories from a protected floppy power lead.
+- [A4000 SD-to-IDE bracket](https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket) · Mount an SD35VC0 adaptor in the expansion bay.
+- [A7 memory modules](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Build 4 MB or 8 MB SIMMs for the A4000 motherboard.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

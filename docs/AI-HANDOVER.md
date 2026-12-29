@@ -2,6 +2,10 @@
 
 Updated: **29 December 2026**. Current PCB revision: **0.1**.
 
+## 29 December 2026 · Project links
+
+Put the connector layout and prototype status first. Added links to the SD35VC0 mounting bracket, power distribution board and A7 SIMM. Checked the README links and reviewed the file changes against `7f101d0eab8f`. The design and manufacturing files are unchanged.
+
 ## 29 December 2026 · Reproduction and safety
 
 The [safety notice](../DISCLAIMER.md) and [reproduction terms](../NOTICE.md#permission-to-reproduce) apply to this project. Personal and non-commercial builds are free of licence fees. Sales and other commercial use require permission. Preserve the existing artwork and KiCad library notices. This documentation update is based on `f6152e03dded`. It changes no design or manufacturing files and adds no hardware test results.
