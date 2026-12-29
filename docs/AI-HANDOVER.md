@@ -2,6 +2,12 @@
 
 Updated: **29 December 2026**. Current PCB revision: **0.1**.
 
+## 29 December 2026 · KiCad board previews
+
+Rendered both sides of the Rev 0.1 IDE expansion board in KiCad 10.0.9 from `b3998c4a64b2`. The temporary render copy hides components and solder paste to show the gold pads. Checked the images, board markings and local links. The PCB and manufacturing files are unchanged.
+
+Physical fit and operation remain unverified. Check socket alignment and clearance before powering the prototype.
+
 ## 29 December 2026 · Project links
 
 Put the connector layout and prototype status first. Added links to the SD35VC0 mounting bracket, power distribution board and A7 SIMM. Checked the README links and reviewed the file changes against `7f101d0eab8f`. The design and manufacturing files are unchanged.

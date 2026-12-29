@@ -1,5 +1,9 @@
 # Changelog
 
+## 29 December 2026 · KiCad board previews
+
+- Added front and rear KiCad renders of the bare Rev 0.1 IDE expansion board to the README. The original layout drawings remain available.
+
 ## 29 December 2026 · Project links, reproduction and safety
 
 - Put the connector layout and prototype status first. Added links to the SD35VC0 mounting bracket, power distribution board and A7 SIMM.

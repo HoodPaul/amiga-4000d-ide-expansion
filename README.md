@@ -11,12 +11,14 @@
 
 **Prototype status** · On 26 October 2026, Paul reported that he had submitted the PCB for fabrication. Physical fit and operation in an Amiga remain unverified.
 
-The two motherboard sockets and both interrupt diodes fit underneath. The board uses black solder mask, white silkscreen and exposed gold pads.
+The two motherboard sockets and both interrupt diodes fit underneath. These KiCad renders show the bare board with black solder mask, white silkscreen and gold (ENIG) pads.
 
-![Front appearance](previews/appearance-front.png)
-![Rear appearance](previews/appearance-rear.png)
+<p align="center">
+  <img src="previews/kicad-front.png" width="48%" alt="Front of the A4000D IDE expansion board with two IDE headers and a floppy pass-through">
+  <img src="previews/kicad-rear.png" width="48%" alt="Rear of the A4000D IDE expansion board with the two motherboard sockets and diode positions">
+</p>
 
-These are unpopulated CAD appearance previews. The gold pads illustrate ENIG. Connector bodies are omitted to show the printing and pads.
+[Front layout drawing](previews/appearance-front.png) · [Rear layout drawing](previews/appearance-rear.png)
 
 ## Downloads
 
