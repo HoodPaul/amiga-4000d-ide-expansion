@@ -1,7 +1,8 @@
 # Changelog
 
-## 29 December 2026 · Reproduction and safety
+## 29 December 2026 · Project links, reproduction and safety
 
+- Put the connector layout and prototype status first. Added links to the SD35VC0 mounting bracket, power distribution board and A7 SIMM.
 - Added the [safety notice](DISCLAIMER.md) and a warning in the README.
 - Clarified [permission for personal and non-commercial builds](NOTICE.md#permission-to-reproduce) and how to request commercial use. The PCB and fabrication files are unchanged.
 
