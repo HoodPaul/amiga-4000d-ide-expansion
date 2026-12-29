@@ -1,6 +1,10 @@
 # Current AI handover
 
-Updated: **26 October 2026**. Current PCB revision: **0.1**.
+Updated: **29 December 2026**. Current PCB revision: **0.1**.
+
+## 29 December 2026 · Reproduction and safety
+
+The [safety notice](../DISCLAIMER.md) and [reproduction terms](../NOTICE.md#permission-to-reproduce) apply to this project. Personal and non-commercial builds are free of licence fees. Sales and other commercial use require permission. Preserve the existing artwork and KiCad library notices. This documentation update is based on `f6152e03dded`. It changes no design or manufacturing files and adds no hardware test results.
 
 ## Purpose and current state
 

@@ -2,6 +2,7 @@
 
 | Guide | Purpose |
 |---|---|
+| [Safety](../DISCLAIMER.md) and [reproduction](../NOTICE.md#permission-to-reproduce) | Precautions, permissions and project credits |
 | [AI-HANDOVER.md](AI-HANDOVER.md) | Current state, authoritative files and next actions |
 | [ASSEMBLY.md](ASSEMBLY.md) | Connector selection, fitting, diode orientation and first tests |
 | [ELECTRICAL.md](ELECTRICAL.md) | Bus arrangement and intentional pin exceptions |
