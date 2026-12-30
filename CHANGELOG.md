@@ -1,5 +1,10 @@
 # Changelog
 
+## 30 December 2026 · Rev 0.1 hardware test
+
+- Paul confirmed a perfect fit and working IDE expansion on an A4000D. He needed IDEfix to detect both IDE channels.
+- Updated the [test log](docs/HARDWARE-TEST-LOG.md) and first-use guidance. The PCB and fabrication files are unchanged.
+
 ## 29 December 2026 · KiCad board previews
 
 - Added front and rear KiCad renders of the bare Rev 0.1 IDE expansion board to the README. The original layout drawings remain available.

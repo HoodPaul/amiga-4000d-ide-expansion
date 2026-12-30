@@ -29,6 +29,9 @@ floppy pass-through, then the secondary IDE output with compatible software.
 Add slave devices only after single-device tests pass. Keep cables short and
 set master/slave jumpers explicitly.
 
-Use backed-up test media and record results in HARDWARE-TEST-LOG.md. Submission
-for fabrication and a successful manufacturer continuity test do not establish
-Amiga compatibility or successful assembly.
+If the secondary channel is missing, check the driver first. On the
+[tested A4000D](HARDWARE-TEST-LOG.md), Paul needed **IDEfix** to see both
+IDE A (J2) and IDE B (J3). Check each drive and its master/slave setting
+separately before testing all four devices together.
+
+Use backed-up test media and record results in the [hardware test log](HARDWARE-TEST-LOG.md).

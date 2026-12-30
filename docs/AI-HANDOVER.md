@@ -1,16 +1,21 @@
 # Current AI handover
 
-Updated: **29 December 2026**. Current PCB revision: **0.1**.
+Updated: **30 December 2026**. Current PCB revision: **0.1**.
+
+## 30 December 2026 · First hardware result
+
+Paul confirmed that Rev 0.1 fitted perfectly and worked on an A4000D.
+He needed IDEfix for the Amiga to recognise both IDE channels. See the
+[hardware test log](HARDWARE-TEST-LOG.md) for the scope of the result.
+Only documentation changed. The submitted PCB and manufacturing package are unchanged.
 
 ## 29 December 2026 · SIMM repository link
 
-Updated the related project link in the README and checked that the new 1M×16 address points to the same Rev A7 repository. The IDE board and its manufacturing files are unchanged. Physical fit and operation remain unverified.
+Updated the related project link in the README and checked that the new 1M×16 address points to the same Rev A7 repository. The IDE board and its manufacturing files are unchanged.
 
 ## 29 December 2026 · KiCad board previews
 
 Rendered both sides of the Rev 0.1 IDE expansion board in KiCad 10.0.9 from `b3998c4a64b2`. The temporary render copy hides components and solder paste to show the gold pads. Checked the images, board markings and local links. The PCB and manufacturing files are unchanged.
-
-Physical fit and operation remain unverified. Check socket alignment and clearance before powering the prototype.
 
 ## 29 December 2026 · Project links
 
@@ -26,9 +31,8 @@ Amiga 4000 Desktop IDE expansion with a matching black-PCB appearance. Two IDE
 outputs support an intended master/slave pair each, with compatible software.
 A 34-pin floppy pass-through also provides a second motherboard support point.
 
-Paul reports that the final PCB files have been submitted for fabrication.
-No received board, approved connector part number, assembled fit or functional
-test has yet been recorded. Do not turn the submission into an operating claim.
+The assembled prototype passed the fit and two-channel detection checks with
+IDEfix. Exact connector part numbers and four-device operation remain open.
 
 ## Authoritative files
 
@@ -68,12 +72,10 @@ fingerprints and manufacturing hashes; it is not a hardware simulation.
 
 ## Next actions
 
-1. Record receipt and inspection of the manufactured boards.
-2. Select socket/header part numbers from actual datasheets. Match J1/J4 mating heights and check pin-20 keying.
-3. Verify board alignment, diode underside clearance, drive cage and cable plug clearance.
-4. Assemble one board, inspect soldering and check all connections and diode directions while unpowered.
-5. Test a spare drive on IDE A, then the floppy pass-through, IDE B and two-device master/slave cables.
-6. Record exact motherboard revision, OS/driver, drive models, jumper settings and cable lengths in HARDWARE-TEST-LOG.md.
+1. Record the exact IDEfix and OS versions, drives, jumpers and cables when available.
+2. Document the fitted connector parts, measured clearances, continuity and diode checks.
+3. Check the floppy pass-through, boot and data integrity on spare media.
+4. Test master/slave pairs on each channel and all four devices together across cold and warm resets.
 
 No confirmed OS unit numbering, boot behaviour, maximum cable length or operating
 speed is available. Keep those open until measured. Use source/WORKFLOW.md before

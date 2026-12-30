@@ -9,7 +9,7 @@
 >
 > Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
 
-**Prototype status** · On 26 October 2026, Paul reported that he had submitted the PCB for fabrication. Physical fit and operation in an Amiga remain unverified.
+**Tested on an A4000D** · The Rev 0.1 board fitted perfectly and worked. Paul needed **IDEfix** for the Amiga to recognise both IDE channels. See the [hardware test log](docs/HARDWARE-TEST-LOG.md) for the result and outstanding checks.
 
 The two motherboard sockets and both interrupt diodes fit underneath. These KiCad renders show the bare board with black solder mask, white silkscreen and gold (ENIG) pads.
 
@@ -45,7 +45,7 @@ Open [Amiga4000_IDE_Expansion.kicad_pro](Amiga4000_IDE_Expansion.kicad_pro) in *
 | Connector pitch | **2.54 mm**, between columns and rows |
 | Motherboard IDE-to-floppy centre spacing | **9.144 mm**, with lengthwise centres aligned |
 
-The board is nominally just narrower than the selected standard 40-pin header body outline. Actual connector dimensions, matching socket heights, diode clearance and drive-cage clearance still need checking.
+The board is nominally just narrower than the selected standard 40-pin header body outline. Check the mating heights and clearances with your own connectors and drive cage.
 
 ## Connectors and parts
 
@@ -67,7 +67,7 @@ Use the [BOM](BOM.csv) and [assembly guide](docs/ASSEMBLY.md). J1 and J4 must ha
 | IDE A / Primary | Master and slave on one IDE cable |
 | IDE B / Secondary | Master and slave on a second IDE cable |
 
-Data and most control signals share the motherboard bus. The host select signals distinguish the two device pairs. D1 and D2 combine the channels' interrupt outputs while isolating them from one another. Compatible four-device IDE software is required for the secondary channel; OS, driver, boot and device combinations remain to be tested.
+Data and most control signals share the motherboard bus. The host select signals distinguish the two device pairs. D1 and D2 combine the channels' interrupt outputs while isolating them from one another. The secondary channel needs compatible four-device IDE software. If you can see devices on IDE A (J2) only, check that IDEfix is active before troubleshooting IDE B (J3).
 
 This is an unbuffered interface. Keep cables short and configure drives explicitly as master or slave. Drives and CF adapters need their normal separate power supply. See the [electrical notes](docs/ELECTRICAL.md) for the deliberate pin exceptions, including output pin 38. No DMA or performance claim is made.
 
@@ -85,7 +85,7 @@ Revision 0.1 printing uses at least 1 mm label height and 0.15 mm strokes. The t
 
 The final KiCad 7.0.11 report contains **zero DRC violations, zero unconnected pads and zero footprint errors**. The PCB has **192 component pads, 56 nets and 77 vias**. Pin maps and unchanged copper, drill and outline exports were checked after the printing changes. See [validation](docs/VALIDATION.md).
 
-CAD checks establish the saved design's consistency. They do not establish physical fit, software compatibility or reliable drive operation. The next steps are board inspection, socket and diode clearance checks, full continuity/diode testing, then a spare drive on IDE A before testing IDE B.
+The first hardware test confirmed fit and detection of both IDE channels with IDEfix. The [test log](docs/HARDWARE-TEST-LOG.md) tracks separate checks for floppy operation, master/slave pairs, all four devices together, boot behaviour and sustained transfers.
 
 Run the portable audit from the repository root:
 

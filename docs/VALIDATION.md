@@ -26,12 +26,15 @@ not run native DRC or prove that a stale recorded netlist represents new edits.
 Run source/check_kicad.py using Python with pcbnew available for a new native DRC
 report. Outputs go under build/ so recorded evidence is not silently replaced.
 
-## Remaining hardware checks
+## Hardware results
 
-The PCB has not been physically fitted, assembled or powered. No original-drive
-timing, interrupt voltage margin, cable-length limit, boot behaviour or OS/driver
-combination has been validated. Socket mating heights, actual connector body
-dimensions, underside diode clearance and drive-cage clearance remain open.
+Paul reported on 30 December 2026 that Rev 0.1 fitted and worked on an A4000D.
+The Amiga recognised both IDE channels with IDEfix. See the
+[hardware test log](HARDWARE-TEST-LOG.md) for the scope of this test.
+
+Drive timing, interrupt voltage margins, cable limits, boot behaviour and
+four-device operation remain open. The fit check did not establish exact
+connector dimensions or clearance measurements for other assemblies.
 
 Use HARDWARE-TEST-LOG.md to record evidence. Keep manufacturer fabrication tests,
 assembled continuity checks and actual Amiga operation as separate results.
